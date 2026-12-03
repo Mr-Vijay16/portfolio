@@ -48,7 +48,7 @@ const Services = () => {
     },
     {
       title: 'Full Stack Development',
-      description: 'Front-end and back-end integration using the Java stack. Building robust web applications from database to user interface.',
+      description: 'Developing responsive web applications using Python and Django, integrating front-end technologies with powerful back-end functionality and database management.',
       icon: <Code2 className="w-10 h-10" />,
     },
   ];

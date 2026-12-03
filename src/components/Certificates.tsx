@@ -36,30 +36,29 @@ const Certificates = () => {
   };
 
   const certificates: Certificate[] = [
-
     {
-  title: 'Claude 101',
-  organization: 'Anthropic',
-  date: '2026',
-  image: '/portfolio/certificates/claude-101.jpg',
-},
-{
-  title: 'GenAI Powered Data Analytics Job Simulation',
-  organization: 'Tata / Forge',
-  date: 'July 11, 2026',
-  image: '/portfolio/certificates/tata-genai-data-analytics.jpg',
-},
-    {
-      title: 'Introduction to Data Science',
-      organization: 'IBM / edX',
-      date: 'April 12, 2024',
-      image: '/portfolio/certificates/ibm-data-science.jpg',
+      title: 'Full Stack Software Testing & Automation Engineering',
+      organization: 'EduSkills Academy',
+      date: 'December 02, 2026',
+      image: '/portfolio/certificates/eduskills-testing-automation.webp',
     },
     {
-      title: 'Frontend Web Development Internship',
-      organization: 'Sattva Infotech',
-      date: 'May 01 – June 30, 2024',
-      image: '/portfolio/certificates/sattva-frontend.jpg',
+      title: 'Claude 101',
+      organization: 'Anthropic',
+      date: 'October 08, 2026',
+      image: '/portfolio/certificates/claude-101.jpg',
+    },
+    {
+      title: 'GenAI Powered Data Analytics Job Simulation',
+      organization: 'Tata / Forge',
+      date: 'July 11, 2026',
+      image: '/portfolio/certificates/tata-genai-data-analytics.jpg',
+    },
+    {
+      title: 'Full Stack Web Development',
+      organization: 'TAP Academy',
+      date: 'June 28, 2025',
+      image: '/portfolio/certificates/tap-full-stack.jpg',
     },
     {
       title: 'Data Science Internship',
@@ -67,11 +66,18 @@ const Certificates = () => {
       date: 'December 16, 2024 – April 12, 2025',
       image: '/portfolio/certificates/skilldzire-data-science.jpg',
     },
+    
     {
-      title: 'Full Stack Web Development',
-      organization: 'TAP Academy',
-      date: 'June 28, 2025',
-      image: '/portfolio/certificates/tap-full-stack.jpg',
+      title: 'Frontend Web Development Internship',
+      organization: 'Sattva Infotech',
+      date: 'May 01 – June 30, 2024',
+      image: '/portfolio/certificates/sattva-frontend.jpg',
+    },
+    {
+      title: 'Introduction to Data Science',
+      organization: 'IBM / edX',
+      date: 'April 12, 2024',
+      image: '/portfolio/certificates/ibm-data-science.jpg',
     },
   ];
 
