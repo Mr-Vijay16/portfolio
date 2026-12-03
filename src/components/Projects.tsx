@@ -46,8 +46,8 @@ const Projects = () => {
       description: 'A hostel management system that helps students and administrators manage room allocations, admissions, fee payments, and hostel records efficiently.',
       image: 'https://images.unsplash.com/photo-1555854877-bab0e564b8d5?auto=format&fit=crop&w=1200&q=80',
       tags: ['Full Stack'],
-      liveLink: 'https://hostel-management-system-1-ensa.onrender.com/',
-      githubLink: 'https://github.com/Mr-Vijay16/Hostel-Management-System',
+      liveLink: 'https://hostel-management-system-az7i.onrender.com/',
+      githubLink: 'https://github.com/Mr-Vijay16/HMS',
       
     },
     {
