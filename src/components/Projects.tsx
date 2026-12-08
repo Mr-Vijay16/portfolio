@@ -34,13 +34,13 @@ const Projects = () => {
 
         <Stagger key={filter} gap={0.2} className="space-y-12">
           {shown.map((p) => (
-            <motion.div key={p.title} variants={item} className="bg-white rounded-2xl overflow-hidden shadow-md transition-all hover:shadow-xl">
+            <motion.div key={p.title} variants={item} className="bg-surface rounded-2xl overflow-hidden shadow-md transition-all hover:shadow-xl">
               <div className="md:grid md:grid-cols-2">
                 <div className="relative h-64 md:h-full overflow-hidden">
                   <img src={asset(p.image)} alt={p.title} loading="lazy" className="w-full h-full object-cover transition-transform duration-500 hover:scale-105" />
                   <div className="absolute top-4 left-4 flex gap-2">
                     {p.tags.map((t) => (
-                      <span key={t} className="px-3 py-1 text-xs font-medium bg-white/80 backdrop-blur-sm text-primary-900 rounded-full">{t}</span>
+                      <span key={t} className="px-3 py-1 text-xs font-medium bg-surface/80 backdrop-blur-sm text-primary-900 rounded-full">{t}</span>
                     ))}
                   </div>
                 </div>

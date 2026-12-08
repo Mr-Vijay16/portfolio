@@ -1,7 +1,7 @@
 // ✏️ EDIT HERE: personal info, contact links, about text.
 export const profile = {
   name: 'H S Vijay',
-  tagline: 'Python Full Stack Developer | Django • React • Web Design',
+  tagline: 'Full Stack Developer |• Pyhton • Django • React • Web Design',
   openToWork: true,
   photo: 'about.webp',
   avatar: 'profile.webp',

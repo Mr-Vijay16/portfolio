@@ -3,12 +3,45 @@
 @tailwind utilities;
 
 @layer base {
+  :root {
+  --p-50: 245 245 245;
+  --p-100: 230 230 230;
+  --p-200: 204 204 204;
+  --p-300: 179 179 179;
+  --p-400: 153 153 153;
+  --p-500: 128 128 128;
+  --p-600: 102 102 102;
+  --p-700: 77 77 77;
+  --p-800: 51 51 51;
+  --p-900: 26 26 26;
+  --p-950: 13 13 13;
+  --surface: 255 255 255;
+    color-scheme: light;
+  }
+  .dark {
+  --p-50: 13 13 13;
+  --p-100: 26 26 26;
+  --p-200: 51 51 51;
+  --p-300: 77 77 77;
+  --p-400: 102 102 102;
+  --p-500: 128 128 128;
+  --p-600: 153 153 153;
+  --p-700: 179 179 179;
+  --p-800: 204 204 204;
+  --p-900: 230 230 230;
+  --p-950: 245 245 245;
+  --surface: 20 20 22;
+    color-scheme: dark;
+  }
+}
+
+@layer base {
   html {
     @apply scroll-smooth;
   }
   
   body {
-    @apply bg-primary-50 text-primary-900 font-sans antialiased;
+    @apply bg-primary-50 text-primary-900 font-sans antialiased transition-colors duration-300;
     text-rendering: optimizeLegibility;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
@@ -64,11 +97,11 @@
   }
   
   .card {
-    @apply bg-white rounded-2xl shadow-sm p-6 transition-all duration-300;
+    @apply bg-surface rounded-2xl shadow-sm p-6 transition-all duration-300;
   }
   
   .glass {
-    @apply bg-white/80 backdrop-blur-lg border border-white/20;
+    @apply bg-surface/80 backdrop-blur-lg border border-white/20;
   }
 
   .nav-link {

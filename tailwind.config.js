@@ -1,5 +1,6 @@
 /** @type {import('tailwindcss').Config} */
 export default {
+  darkMode: 'class',
   content: ['./index.html', './src/**/*.{js,ts,jsx,tsx}'],
   theme: {
     extend: {
@@ -9,18 +10,19 @@ export default {
       },
       colors: {
         primary: {
-          50: '#f5f5f5',
-          100: '#e6e6e6',
-          200: '#cccccc',
-          300: '#b3b3b3',
-          400: '#999999',
-          500: '#808080',
-          600: '#666666',
-          700: '#4d4d4d',
-          800: '#333333',
-          900: '#1a1a1a',
-          950: '#0d0d0d',
+          50: 'rgb(var(--p-50) / <alpha-value>)',
+          100: 'rgb(var(--p-100) / <alpha-value>)',
+          200: 'rgb(var(--p-200) / <alpha-value>)',
+          300: 'rgb(var(--p-300) / <alpha-value>)',
+          400: 'rgb(var(--p-400) / <alpha-value>)',
+          500: 'rgb(var(--p-500) / <alpha-value>)',
+          600: 'rgb(var(--p-600) / <alpha-value>)',
+          700: 'rgb(var(--p-700) / <alpha-value>)',
+          800: 'rgb(var(--p-800) / <alpha-value>)',
+          900: 'rgb(var(--p-900) / <alpha-value>)',
+          950: 'rgb(var(--p-950) / <alpha-value>)',
         },
+        surface: 'rgb(var(--surface) / <alpha-value>)',
         accent: {
           light: '#6e6e73',
           DEFAULT: '#0071e3',

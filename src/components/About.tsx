@@ -13,13 +13,13 @@ const facts = [
 ];
 
 const About = () => (
-  <section id="about" className="section bg-white">
+  <section id="about" className="section bg-surface">
     <div className="container-custom">
       <SectionHeading title="About Me" subtitle="Get to know me better" />
       <Stagger gap={0.1} className="grid md:grid-cols-2 gap-12 items-center">
         <motion.div variants={item} className="relative mx-auto max-w-sm">
           <div className="absolute inset-0 rounded-2xl bg-gradient-to-tr from-accent/10 to-accent/5 rotate-3"></div>
-          <div className="relative overflow-hidden rounded-2xl bg-gray-100">
+          <div className="relative overflow-hidden rounded-2xl bg-gray-100 dark:bg-neutral-800">
             <img src={asset(profile.photo)} alt={profile.name} loading="lazy" className="w-full h-[500px] object-cover object-top" />
           </div>
         </motion.div>

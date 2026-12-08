@@ -1,6 +1,7 @@
 import { useState, useEffect } from 'react';
 import { Menu, X, Eye } from 'lucide-react';
 import { motion } from 'framer-motion';
+import ThemeToggle from './ThemeToggle';
 import { profile } from '../data/profile';
 import { asset } from '../lib/asset';
 
@@ -39,7 +40,7 @@ const Header = () => {
   return (
     <header
       className={`fixed w-full z-50 transition-all duration-300 ${
-        isScrolled ? 'py-3 bg-white/90 backdrop-blur-sm shadow-sm' : 'py-5 bg-transparent'
+        isScrolled ? 'py-3 bg-surface/90 backdrop-blur-sm shadow-sm' : 'py-5 bg-transparent'
       }`}
     >
       <div className="container-custom flex items-center justify-between">
@@ -59,6 +60,7 @@ const Header = () => {
           </a>
         </div>
 
+        <div className="flex items-center gap-2 md:gap-6">
         <nav className="hidden md:block" aria-label="Main">
           <ul className="flex space-x-8">
             {navItems.map((n) => (
@@ -82,6 +84,8 @@ const Header = () => {
           </ul>
         </nav>
 
+        <ThemeToggle />
+
         <button
           onClick={() => setMenuOpen(!menuOpen)}
           className="inline-flex items-center p-2 md:hidden text-primary-800"
@@ -90,13 +94,14 @@ const Header = () => {
         >
           {menuOpen ? <X size={24} /> : <Menu size={24} />}
         </button>
+        </div>
       </div>
 
       {menuOpen && (
         <motion.div
           initial={{ opacity: 0, y: -10 }}
           animate={{ opacity: 1, y: 0 }}
-          className="md:hidden absolute top-full left-0 w-full bg-white shadow-lg"
+          className="md:hidden absolute top-full left-0 w-full bg-surface shadow-lg"
         >
           <ul className="container-custom py-4 flex flex-col space-y-3">
             {navItems.map((n) => (

@@ -10,7 +10,7 @@ const categories = skills.reduce<Record<string, typeof skills>>((acc, s) => {
 }, {});
 
 const Skills = () => (
-  <section id="skills" className="section bg-gradient-to-b from-white to-primary-50">
+  <section id="skills" className="section bg-gradient-to-b from-surface to-primary-50">
     <div className="container-custom">
       <SectionHeading title="Skills" subtitle="Technologies I work with" />
       <Stagger gap={0.1} className="space-y-10">

@@ -15,7 +15,7 @@ const Hero = () => (
       <div className="max-w-3xl mx-auto text-center">
         <motion.div initial={{ opacity: 0, y: 20 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.7 }} className="mb-8">
           {profile.openToWork && (
-            <span className="inline-flex items-center gap-2 mb-6 px-4 py-1.5 rounded-full bg-green-100 text-green-700 text-sm font-medium">
+            <span className="inline-flex items-center gap-2 mb-6 px-4 py-1.5 rounded-full bg-green-100 text-green-700 dark:bg-green-900/40 dark:text-green-300 text-sm font-medium">
               <span className="h-2 w-2 rounded-full bg-green-500 animate-pulse"></span>
               Open to work
             </span>

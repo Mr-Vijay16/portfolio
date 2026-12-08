@@ -34,8 +34,8 @@ const Certificates = () => {
 
         <Stagger key={filter} className="grid md:grid-cols-2 gap-6">
           {shown.map((c) => (
-            <motion.div key={c.title} variants={item} className="bg-white rounded-2xl overflow-hidden shadow-md transition-all hover:shadow-xl flex flex-col h-full">
-              <div className="w-full h-56 bg-gray-50 flex items-center justify-center p-4">
+            <motion.div key={c.title} variants={item} className="bg-surface rounded-2xl overflow-hidden shadow-md transition-all hover:shadow-xl flex flex-col h-full">
+              <div className="w-full h-56 bg-gray-50 dark:bg-neutral-800 flex items-center justify-center p-4">
                 <img src={asset(c.image)} alt={c.title} loading="lazy" className="max-w-full max-h-full object-contain rounded-lg" />
               </div>
               <div className="p-6 flex flex-col flex-1">

@@ -60,7 +60,7 @@ const Contact = () => {
   };
 
   return (
-    <section id="contact" className="section bg-white">
+    <section id="contact" className="section bg-surface">
       <div className="container-custom">
         <SectionHeading title="Contact Me" subtitle="Let's get in touch" />
         <Stagger gap={0.2} className="grid md:grid-cols-2 gap-12 items-start">
@@ -88,7 +88,7 @@ const Contact = () => {
             <div className="bg-primary-50 p-8 rounded-2xl h-full">
               <h3 className="text-xl font-medium text-primary-900 mb-6">Send Me a Message</h3>
               {isSubmitted ? (
-                <div className="bg-green-50 border border-green-200 text-green-700 p-4 rounded-lg">
+                <div className="bg-green-50 border border-green-200 text-green-700 dark:bg-green-900/30 dark:border-green-800 dark:text-green-300 p-4 rounded-lg">
                   Thank you for your message! I'll get back to you as soon as possible.
                 </div>
               ) : (

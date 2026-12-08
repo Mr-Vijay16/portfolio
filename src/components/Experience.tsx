@@ -6,7 +6,7 @@ import { item } from './common/variants';
 import { experience } from '../data/experience';
 
 const Experience = () => (
-  <section id="experience" className="section bg-white">
+  <section id="experience" className="section bg-surface">
     <div className="container-custom max-w-3xl">
       <SectionHeading title="Experience" subtitle="Internships & training" />
       <Stagger className="relative border-l-2 border-primary-200 ml-4 space-y-10">
