@@ -24,3 +24,6 @@ dist-ssr
 *.sw?
 .env
 
+
+# Vite temp files
+*.timestamp-*.mjs
